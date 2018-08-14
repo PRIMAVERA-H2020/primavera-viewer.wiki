@@ -72,12 +72,7 @@ optional arguments:
                         input longitude max bound constraint
 ```
 
-### Example comparison
-
-A example of the command line operation comparing the annual mean timeseries of the tasmax variable for the HadGem3-GC31-HM (high-res) model and the HadGem3-GC31-HM (low-res) model, r1i1p1f1 ensemble members, for an area averaged over Greenland spanning 1950-2010 (output as a .nc file): 
-```
-python3 bin/PRIMAVERA_comparison.py -var tasmax -mod MOHC.HadGEM3-GC31-HM MOHC.HadGEM3-GC31-LM -ens r1i1p1f1 -stat 'annual_mean_timeseries' -out 'net_cdf' -styr 1950 -enyr 2010 -latmin 70.50 -latmax 80.50 -lonmin 309.5 -lonmax 334.50
-```
+# Inputs and constraints
 
 ### Location constraints
 
@@ -90,3 +85,12 @@ If no region is specified the operation simply defines the entire globe as the r
 At a specific point, the package extracts data from the nearest known point in each coordinate grid for each of the specified models. If a region of points is specified, the package extracts data from all points within the defined boundaries and produces an area average of the data.
 
 ### Statistical Analysis
+
+### Output options
+
+### Example comparison
+
+A example of the command line operation comparing the annual mean timeseries of the tasmax variable for the HadGem3-GC31-HM (high-res) model and the HadGem3-GC31-HM (low-res) model, r1i1p1f1 ensemble members, for an area averaged over Greenland spanning 1950-2010 (output as a .nc file): 
+```
+python3 bin/PRIMAVERA_comparison.py -var tasmax -mod MOHC.HadGEM3-GC31-HM MOHC.HadGEM3-GC31-LM -ens r1i1p1f1 -stat 'annual_mean_timeseries' -out 'net_cdf' -styr 1950 -enyr 2010 -latmin 70.50 -latmax 80.50 -lonmin 309.5 -lonmax 334.50
+```
