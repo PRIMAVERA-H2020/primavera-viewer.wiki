@@ -79,6 +79,6 @@ A example of the command line operation comparing the annual mean timeseries of 
 python3 bin/PRIMAVERA_comparison.py -var tasmax -mod MOHC.HadGEM3-GC31-HM MOHC.HadGEM3-GC31-LM -ens r1i1p1f1 -stat 'annual_mean_timeseries' -out 'net_cdf' -styr 1950 -enyr 2010 -latmin 70.50 -latmax 80.50 -lonmin 309.5 -lonmax 334.50
 ```
 
-###Location constraints
+### Location constraints
 
-###Statistical Analysis
+### Statistical Analysis
