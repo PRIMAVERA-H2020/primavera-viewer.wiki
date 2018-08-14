@@ -12,13 +12,13 @@ The operation of this package requires optional arguments to be specified on the
 * Time constraints
 * Location constraints
 
-The data sources themselves must be linked to the the pathways defined in the package using a .json configuration file. 
+The scope of options for these arguments is dependent on the data accessible to the comparison tool. Data sources are linked to the specified input arguments (model and ensemble member) using a .json configuration file. Details of how to produce such a file and descriptions of the formatting when specifying inputs are shown below.
 
 ### Producing a JSON configuration file
 
 The JSON file relates the relevant source data directory structure to that used in the primavera-viewer package. 
 
-The conventional method for structuring PRIMAVERA data uses the CMIP6 Data Reference Syntax described in detail at https://docs.google.com/document/d/1h0r8RZr_f3-8egBMMh7aqLwy3snpD6_MrDz1q8n5XUk/.
+The conventional method for structuring PRIMAVERA data uses the CMIP6 Data Reference Syntax (DRS) described in detail at https://docs.google.com/document/d/1h0r8RZr_f3-8egBMMh7aqLwy3snpD6_MrDz1q8n5XUk/.
 
 An example illustrating how to construct a .json configuration file is included in `primavera_viewer/EXAMPLES` directory of the package.
 
@@ -71,8 +71,28 @@ optional arguments:
   -lonmax LONGITUDE_MAX_BOUND, --longitude_max_bound LONGITUDE_MAX_BOUND
                         input longitude max bound constraint
 ```
+### Example comparison
+
+A example of the command line operation comparing the annual mean timeseries of the tasmax variable for the HadGem3-GC31-HM (high-res) model and the HadGem3-GC31-HM (low-res) model, r1i1p1f1 ensemble members, for an area averaged over Greenland spanning 1950-2010 (output as a .nc file): 
+```
+python3 bin/PRIMAVERA_comparison.py -var tasmax -mod MOHC.HadGEM3-GC31-HM MOHC.HadGEM3-GC31-LM -ens r1i1p1f1 -stat 'annual_mean_timeseries' -out 'net_cdf' -styr 1950 -enyr 2010 -latmin 70.50 -latmax 80.50 -lonmin 309.5 -lonmax 334.50
+```
 
 # Inputs and constraints
+
+### Variables, models and ensemble members
+
+These command line arguments are specified as lists in the format of `-arg arg1 arg2 arg3 etc`
+
+Each model argument must be specified using the DRS format `<institution_id>.<source_id>`
+
+The current version of the primavera-viewer package has been tested using six models at varying resolutions:
+* MOHC.HadGEM3-GC31-LM
+* MOHC.HadGEM3-GC31-MM
+* MOHC.HadGEM3-GC31-HM
+* CMCC.CMCC-CM2-HR4
+* EC-Earth-Consortium.EC-Earth3
+* ECMWF.ECMWF-IFS-LR
 
 ### Location constraints
 
@@ -86,11 +106,18 @@ At a specific point, the package extracts data from the nearest known point in e
 
 ### Statistical Analysis
 
+A number of statistical analysis processes are available through the comparison tool. These consist of:
+
+**annual_mean_timeseries:** a year-by-year mean of the constrained data
+
+**monthly_mean_timeseries:** a month-by-month mean of the constrained data
+
+**daily_mean_timeseries:** a day-by-day mean of constrained data
+
+**daily_anomaly_timeseries:** difference between the day-by-day mean and the monthly mean spanning the time period
+
+**monthly_mean_anomaly_timeseries:** difference between the month-by-month mean and the monthly mean spanning the time period
+
+**monthly_maximum_anomaly_timeseries:** difference between the month-by-month maximum and the monthly mean spanning the time period
+
 ### Output options
-
-### Example comparison
-
-A example of the command line operation comparing the annual mean timeseries of the tasmax variable for the HadGem3-GC31-HM (high-res) model and the HadGem3-GC31-HM (low-res) model, r1i1p1f1 ensemble members, for an area averaged over Greenland spanning 1950-2010 (output as a .nc file): 
-```
-python3 bin/PRIMAVERA_comparison.py -var tasmax -mod MOHC.HadGEM3-GC31-HM MOHC.HadGEM3-GC31-LM -ens r1i1p1f1 -stat 'annual_mean_timeseries' -out 'net_cdf' -styr 1950 -enyr 2010 -latmin 70.50 -latmax 80.50 -lonmin 309.5 -lonmax 334.50
-```
