@@ -10,7 +10,7 @@ The JSON file relates the relevant source data directory structure to that used 
 
 The conventional method for structuring PRIMAVERA data uses the CMIP6 Data Reference Syntax described in detail at https://docs.google.com/document/d/1h0r8RZr_f3-8egBMMh7aqLwy3snpD6_MrDz1q8n5XUk/.
 
-An example for how to construct a .json configuration file is included in `primavera_viewer/EXAMPLES` directory of the package.
+An example illustrating how to construct a .json configuration file is included in `primavera_viewer/EXAMPLES` directory of the package.
 
 ### Command line operations
 
