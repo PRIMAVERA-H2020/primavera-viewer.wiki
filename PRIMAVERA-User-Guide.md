@@ -14,7 +14,7 @@ An example for how to construct a .json configuration file is included in `prima
 
 ### Command line operations
 
-
+```
 usage: PRIMAVERA_comparison.py [-h] [-var VARIABLE [VARIABLE ...]]
                                [-mod MODELS [MODELS ...]]
                                [-ens ENSEMBLES [ENSEMBLES ...]]
@@ -54,4 +54,4 @@ optional arguments:
                         input longitude min bound constraint
   -lonmax LONGITUDE_MAX_BOUND, --longitude_max_bound LONGITUDE_MAX_BOUND
                         input longitude max bound constraint
-
+```
