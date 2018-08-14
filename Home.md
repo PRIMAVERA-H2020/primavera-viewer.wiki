@@ -6,7 +6,7 @@ By specifying models and ensemble members to be compared the package will unify 
 
 ## GETTING STARTED
 
-**Clone the primavera-viewer repository locally using:**
+Clone the primavera-viewer repository locally using:
 
 `$ cd ~/path/to/directory/`
 
