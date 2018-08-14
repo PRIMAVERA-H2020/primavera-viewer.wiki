@@ -1,8 +1,8 @@
 # Welcome to the primavera-viewer wiki!
 
-The primavera-viewer package is used as an initial tool to compare multi-model multi-resolution global datasets from the EU Horizon 2020 PRIMAVERA Project. 
+The primavera-viewer package is an initial tool used to compare multi-model multi-resolution global datasets from the EU Horizon 2020 PRIMAVERA Project. 
 
-By specifying models and ensemble members to be compared the package will unify the datasets and constrain at the requested location and over the required time period. The requested statistical analysis can be output as either a plot or a net_cdf file
+By specifying models and ensemble members to be compared the package will unify the datasets and constrain at the requested location and over the required time period. The requested statistical analysis can be output as either a plot or a net_cdf file.
 
 ## GETTING STARTED
 
