@@ -1,1 +1,5 @@
-# PRIMAVERA-viewer user guide
+# Using the package
+
+### Information
+
+Run the package 
