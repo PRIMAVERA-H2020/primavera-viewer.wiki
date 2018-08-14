@@ -121,3 +121,7 @@ A number of statistical analysis processes are available through the comparison 
 **monthly_maximum_anomaly_timeseries:** difference between the month-by-month maximum and the monthly mean spanning the time period
 
 ### Output options
+
+The two options for the output are 
+1. A net_cdf file
+2. A plot of of the requested analysis
