@@ -81,11 +81,12 @@ python3 bin/PRIMAVERA_comparison.py -var tasmax -mod MOHC.HadGEM3-GC31-HM MOHC.H
 
 ### Location constraints
 
-The primavera-viewer package allows for either a point or region to be specified at which the requested statistical procedures are performed.
-A single point is specified by a latitude and longitude coordinate (degrees North and degrees East respectively). 
-A region is specified by defining latitude and longitude bounds using the same units. 
+The input location for the primavera-viewer tool can be one of two options:
+* A single point is specified by a latitude and longitude coordinate (units of degrees North and degrees East respectively).
+* A region of points defined by latitude and longitude boundaries using the same units. 
+
 If no region is specified the operation simply defines the entire globe as the requested region.
 
-At a specific point, the package extracts data from the nearest known point in each coordinate grid for each of the specified models. If a region is specified, the package extracts data from all points within the specified boundaries and produces an area average of the data.
+At a specific point, the package extracts data from the nearest known point in each coordinate grid for each of the specified models. If a region of points is specified, the package extracts data from all points within the defined boundaries and produces an area average of the data.
 
 ### Statistical Analysis
