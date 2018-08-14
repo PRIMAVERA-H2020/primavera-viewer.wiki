@@ -122,6 +122,8 @@ A number of statistical analysis processes are available through the comparison 
 
 ### Output options
 
-The two options for the output are 
+The two options for the output are:
+ 
 **net_cdf** A .nc file
+
 **plot** A plot of the requested analysis
