@@ -2,9 +2,11 @@
 
 The primavera-viewer packaged is used as an initial tool to compare multi-model multi-resolution global datasets from the EU Horizon 2020 PRIMAVERA Project. 
 
+By specifying models and ensemble members to be compared the package will unify the datasets so and constrain at the requested location and over the required time period. The requested statistical analysis can be output as either a plot or a net_cdf file
+
 ## GETTING STARTED
 
-**STEP 1:** Clone the primavera-viewer repository locally using
+**Clone the primavera-viewer repository locally using:**
 
 `cd ~/path/to/directory/`
 
@@ -12,35 +14,28 @@ The primavera-viewer packaged is used as an initial tool to compare multi-model 
 
 ### Conda environments
 
-**STEP 2:** Export a Python 3 conda environment
+Export a Python 3 conda environment
 
 An experimental Python 3 conda environment via NFS:
 
-export PATH=/data/cr1/jseddon/software/conda/bin:$PATH
+`export PATH=/data/cr1/jseddon/software/conda/bin:$PATH`
 
-. activate py3-6
+`. activate py3-6`
 
 An experimental Python 3 conda environment at JASMIN:
 
-export PATH=/group_workspaces/jasmin2/primavera1/tools/miniconda2/bin:$PATH
+`export PATH=/group_workspaces/jasmin2/primavera1/tools/miniconda2/bin:$PATH`
 
-. activate py3-6
+`. activate py3-6`
 
-The `PYTHONPATH` environment variable must include the primavera-val directory. Add this to the pathway using:
+### Pathways
+
+The `PYTHONPATH` environment variable must include the primavera-viewer directory. Add this pathway using:
 
 `PYTHONPATH=~/path/to/directory/primavera-viewer`
 
-## USING THE PACKAGE 
+### Additional requirements
+
+Iris (http://scitools.org.uk/iris/) package tested under Iris 2.1.
 
 
-
-
-
-
-#### Requires
-
-Iris (http://scitools.org.uk/iris/) Tested under Iris 2.1.
-
-#### Environment Variables
-
-The `PYTHONPATH` environment variable must include the primavera-val directory.
