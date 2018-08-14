@@ -2,7 +2,17 @@
 
 ### Information
 
-The operation of this package requires arguments such as variables, timespan constraints, models to be compared, etc to be specified on the command line. The data sources themselves must be linked to the the pathways defined in the package using a .json configuration file. 
+The operation of this package requires optional arguments to be specified on the command line:
+
+* A data variable
+* Models for comparison
+* Ensemble members for comparison
+* Statistical analysis required
+* Output type
+* Time constraints
+* Location constraints
+
+The data sources themselves must be linked to the the pathways defined in the package using a .json configuration file. 
 
 ### Producing a JSON configuration file
 
