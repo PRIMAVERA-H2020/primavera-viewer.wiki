@@ -32,7 +32,7 @@ $ . activate py3-6
 
 The `PYTHONPATH` environment variable must include the primavera-viewer directory. Add this pathway using:
 
-`$ PYTHONPATH=~/path/to/directory/primavera-viewer`
+`$ export PYTHONPATH=~/path/to/directory/primavera-viewer`
 
 ### Additional requirements
 
