@@ -26,7 +26,7 @@ An example illustrating how to construct a .json configuration file is included 
 
 Operation from the command line is performed using the command 
 
-`python 3 bin/PRIMAVERA_comparison.py`
+`$ python 3 bin/PRIMAVERA_comparison.py`
 
 with the addition of the specified variables below required for comparison.
 
@@ -75,7 +75,7 @@ optional arguments:
 
 A example of the command line operation comparing the annual mean timeseries of the tasmax variable for the HadGem3-GC31-HM (high-res) model and the HadGem3-GC31-HM (low-res) model, r1i1p1f1 ensemble members, for an area averaged over Greenland spanning 1950-2010 (output as a `.nc` file): 
 ```
-python3 bin/PRIMAVERA_comparison.py -var tasmax -mod MOHC.HadGEM3-GC31-HM MOHC.HadGEM3-GC31-LM -ens r1i1p1f1 -stat 'annual_mean_timeseries' -out 'netCDF' -styr 1950 -enyr 2010 -latmin 70.50 -latmax 80.50 -lonmin 309.5 -lonmax 334.50
+$ python3 bin/PRIMAVERA_comparison.py -var tasmax -mod MOHC.HadGEM3-GC31-HM MOHC.HadGEM3-GC31-LM -ens r1i1p1f1 -stat 'annual_mean_timeseries' -out 'netCDF' -styr 1950 -enyr 2010 -latmin 70.50 -latmax 80.50 -lonmin 309.5 -lonmax 334.50
 ```
 
 # Inputs and constraints
