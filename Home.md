@@ -18,7 +18,7 @@ Export a Python 3 conda environment
 
 An experimental Python 3 conda environment via NFS:
 ```
-$ export PATH=/data/cr1/jseddon/software/conda/bin:$PATH`
+$ export PATH=/data/cr1/jseddon/software/conda/bin:$PATH
 
 $ . activate py3-6
 ```
