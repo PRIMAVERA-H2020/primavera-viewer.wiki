@@ -6,7 +6,7 @@ The primavera-viewer tool is set up to handle large multi-dimensional netCDF dat
 
 However, the structure and storage layout of the netCDF files have also been found to significantly limit processing times and tool operation. Rechunking PRIMAVERA datasets to appeal to a storage layout that suits a specific data access pattern, for example, a time series at a single spatial location, has been found to rapidly increase processing speeds.
 
-For a detailed discussion on chunking netCDF files, why it matters and how general rechunking affects processing times visit: 
+For a detailed discussion on chunking netCDF files, why it matters and how general rechunking impacts processing times visit: 
 
 https://www.unidata.ucar.edu/blogs/developer/entry/chunking_data_why_it_matters
 
