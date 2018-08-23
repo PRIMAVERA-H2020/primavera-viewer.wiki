@@ -35,7 +35,7 @@ Initial findings:
 | Chunk Size | Chunk Shape | Processing Time (s) | Notes |
 | ---------- | ----------- | ------------------- | ----- |
 | Original yearly files  | 1x768x1024  | 250.3 | Conventional netCDF chunk shape favours spatial dimensions. Read access is slow for plotting a time series |
-| Original concatenated files | 1x768x1024  | 244.1 | Concatenating before loading in data increases data processing times by minimal amount | 
+| Original concatenated file | 1x768x1024  | 244.1 | Concatenating before loading in data increases data processing times by minimal amount | 
 | 4096 Bytes | 2x19x26 | 77.4 | Even a small change to the original chunk shape causes significant reduction in processing times |
 | 8192 Bytes | 3x23x29 | 83.3 | Additional changes to chunk shape may not directly lead to reduced processing times |
 | 16384 Bytes | 4x27x36 | 61.3 | Increasing the chunk sizes generally leads to a reduction in processing times |
