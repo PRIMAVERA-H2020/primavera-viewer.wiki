@@ -26,7 +26,7 @@ The code used to find the optimal chunk shape for any given chunk size is found 
 
 Rechunking can be done on the linux command line using:
 
-`$ nccopy -c time/time_chunk,lat/lat_chunk,lon/lon_chunk infile outfile`
+`$ nccopy -c time/<time_chunk>,lat/<lat_chunk>,lon/<lon_chunk> <infile> <outfile>`
 
 Details of this operation can be found at: https://www.unidata.ucar.edu/software/netcdf/docs/netcdf_utilities_guide.html#guide_nccopy
 
