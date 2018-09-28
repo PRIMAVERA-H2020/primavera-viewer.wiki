@@ -122,8 +122,10 @@ A number of statistical analysis processes are available through the comparison 
 
 ### Output options
 
-The two options for the output are:
+The three options for the output are:
  
 **netCDF:** a `.nc` file
 
 **plot:** a plot of the requested analysis
+
+**both:** a '.nc' file and a PNG plot
